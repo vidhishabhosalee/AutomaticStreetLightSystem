@@ -1,0 +1,29 @@
+## 🔌 Circuit Connections
+
+### Components Used
+- LDR (Light Dependent Resistor)
+- BC547 NPN Transistor
+- LED
+- 10kΩ Resistor
+- 220Ω Resistor
+- Breadboard
+- Jumper Wires
+- 5V DC Supply
+
+### Connection Table
+
+| Component | Connection |
+|---|---|
+| LDR Terminal 1 | 5V |
+| LDR Terminal 2 | BC547 Base |
+| 10kΩ Resistor Terminal 1 | BC547 Base |
+| 10kΩ Resistor Terminal 2 | 5V |
+| BC547 Emitter | GND |
+| BC547 Collector | LED Cathode (-) |
+| LED Anode (+) | 220Ω Resistor |
+| 220Ω Resistor | 5V |
+
+### Working
+- In bright light, the LDR keeps the transistor OFF, so the LED remains OFF.
+- In darkness, the LDR resistance increases, switching the BC547 transistor ON.
+- The LED glows automatically, functioning as a street light.
